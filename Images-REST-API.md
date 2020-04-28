@@ -28,7 +28,7 @@ Status: 200 OK, body: "https://colored-backend-eu-north-1.s3.eu-north-1.amazonaw
 #### Image create
 ```POST /images``` with json body.
 #### List uploaded images
-```GET /me/images```
+```GET /images```
 #### Get image by id
 ```GET images/id```
 #### Image update
