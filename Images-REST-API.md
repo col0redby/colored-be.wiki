@@ -2,7 +2,7 @@ Welcome to the colored-be wiki!
 
 ## Images REST API
 
-#### Postman collection: 
+#### Postman collection: [Colored_Images](https://github.com/col0redby/colored-be/blob/master/postman/Colored-%20Images.postman_collection.json)
 
 #### Image upload
 ```POST /images/upload``` with ```multipart/form-data``` body type and at least one part containing header from
