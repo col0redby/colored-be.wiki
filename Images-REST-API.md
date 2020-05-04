@@ -2,6 +2,8 @@ Welcome to the colored-be wiki!
 
 ## Images REST API
 
+#### Postman collection: 
+
 #### Image upload
 ```POST /images/upload``` with ```multipart/form-data``` body type and at least one part containing header from
 * Content-Type: image/jpeg
