@@ -1,5 +1,3 @@
-Welcome to the colored-be wiki!
-
 ## Images REST API
 
 #### Postman collection: [Colored_Images](https://github.com/col0redby/colored-be/blob/master/postman/Colored-%20Images.postman_collection.json)
