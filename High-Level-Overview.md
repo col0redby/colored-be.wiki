@@ -1,0 +1,1 @@
+![High level overview](https://github.com/col0redby/colored-be/blob/media/media/ColoredHighLevelOverview.png)
