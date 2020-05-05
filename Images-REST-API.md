@@ -2,6 +2,7 @@
 
 #### Postman collection: [Colored_Images](https://github.com/col0redby/colored-be/blob/master/postman/Colored-%20Images.postman_collection.json)
 
+(Outdated)
 #### Image upload
 ```POST /images/upload``` with ```multipart/form-data``` body type and at least one part containing header from
 * Content-Type: image/jpeg
